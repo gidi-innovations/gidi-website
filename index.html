@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>G.I.D.I</title>
-<meta name="claude:search" content="Company website for G.I.D.I, a design and construction firm. It opens on two houses side by side: scrolling builds one from footings to finished home beside the other, lights both at dusk, turns them into pencil sketches, lifts to an aerial view and lands on their floor plans. Then a four-step process, services, figures and a quote request. Dark cinematic style with a cream paper interlude.">
+<meta name="claude:search" content="Company website for G.I.D.I, a design and construction firm. It opens on two houses side by side: scrolling builds one from footings to finished home beside the other, lights both at dusk, then settles into a pencil sketch. Then a four-step process, services, figures and a quote request. Dark cinematic style with a cream paper interlude.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Norican&family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap">
@@ -62,8 +62,8 @@ nav .btn{color:#14110A;font-size:14px;min-height:40px;padding:0 18px}
 
 <main id="top">
 <style>
-/* Opening: two houses side by side on one sticky stage. Left is built by the scroll, right stands finished; then both light up, turn to sketch, are seen from the air and land on their floor plans. */
-.duo{position:relative;height:calc(100svh + 7 * 88svh)}
+/* Opening: two houses side by side on one sticky stage. Left is built by the scroll, right stands finished; both light up, then settle once into a pencil sketch. Pictures never move or zoom. */
+.duo{position:relative;height:calc(100svh + 3.6 * 80svh)}
 .dstage{position:sticky;top:0;height:100svh;overflow:hidden;background:linear-gradient(#0A1424 0%,#14233B 38%,#101B2C 78%,#07101C 100%)}
 .paper{position:absolute;inset:0;background:#F1EBDD;opacity:0}
 .half{position:absolute;bottom:9svh;width:52%;height:min(60svh,38vw);overflow:hidden;
@@ -76,11 +76,9 @@ nav .btn{color:#14110A;font-size:14px;min-height:40px;padding:0 18px}
 .half canvas{filter:saturate(.82) brightness(.88)}
 .half.a img,.half.a canvas{object-position:78% 50%}
 .half.b img{object-position:8% 50%}
-.plan{position:absolute;bottom:13svh;width:42%;height:min(56svh,40vw);opacity:0;mix-blend-mode:multiply;object-fit:contain}
-.plan.a{left:5%}.plan.b{right:5%}
 .says{position:absolute;left:0;right:0;top:calc(84px + 3svh);text-align:center;color:var(--ink);transition:color .4s ease}
-.say{position:absolute;inset:0 0 auto;padding:0 var(--gr) 0 var(--gl);opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease;pointer-events:none}
-.say.on{opacity:1;transform:none}
+.say{position:absolute;inset:0 0 auto;padding:0 var(--gr) 0 var(--gl);opacity:0;transition:opacity .6s ease;pointer-events:none}
+.say.on{opacity:1}
 .say h1,.say h2{font-weight:600;font-size:clamp(34px,min(5.6vw,9.5svh),84px);line-height:1.02;letter-spacing:-.02em}
 .say p{margin:14px auto 0;max-width:54ch;font-size:17px;line-height:1.5;opacity:.86;text-wrap:balance}
 .tags{position:absolute;left:0;right:0;bottom:max(3.4svh,env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:0 var(--gr) 0 var(--gl);font-size:14px;color:var(--soft);transition:color .4s ease}
@@ -92,37 +90,29 @@ nav .btn{color:#14110A;font-size:14px;min-height:40px;padding:0 18px}
 .half,.half.a,.half.b{left:0;right:auto;width:100%;height:min(27svh,60vw);bottom:auto}
 .half.a{top:35svh}.half.b{top:59svh}
 .half.a,.half.b{-webkit-mask:linear-gradient(transparent 0,#000 24%,#000 84%,transparent 100%);mask:linear-gradient(transparent 0,#000 24%,#000 84%,transparent 100%)}
-.plan{width:86%;height:26svh}.plan.a{left:7%;top:33svh;bottom:auto}.plan.b{right:7%;top:60svh;bottom:auto}
 .says{top:calc(70px + 1.5svh)}.say h1,.say h2{font-size:clamp(32px,min(10vw,6svh),46px)}.say p{font-size:15.5px;margin-top:10px}
 .tags{grid-template-columns:minmax(0,1fr);justify-items:center}.tags span{display:none}.tags .acts .btn{padding:0 18px}}
 header{transition:color .3s ease}
 header.onlight{background:linear-gradient(rgba(241,235,221,.94),rgba(241,235,221,0));color:#14233B}
 header.onlight nav a:not(.btn){color:#33435C}
 </style>
-<section class="duo" id="duo" aria-label="Two houses, from bare ground to floor plan">
+<section class="duo" id="duo" aria-label="Two houses, from bare ground to finished home">
   <div class="dstage" id="dstage">
     <div class="paper" data-k="paper"></div>
     <div class="half a">
       <canvas id="build" width="1120" height="630" role="img" aria-label="Three-level house being built, from footings to finished walls"></canvas>
       <img data-k="adusk" src="flow/a_dusk.webp" alt="Render of the finished three-level house at dusk">
       <img data-k="ask" src="flow/a_sk.webp" alt="">
-      <img data-k="aair" src="flow/a_air.webp" alt="Render of the three-level house and its roof terrace from the air">
     </div>
     <div class="half b">
       <img data-k="bdusk" src="flow/b_dusk.webp" alt="Render of the finished two-storey house at dusk">
       <img data-k="bsk" src="flow/b_sk.webp" alt="">
-      <img data-k="bair" src="flow/b_air.webp" alt="Render of the two-storey house, driveway and pool from the air">
     </div>
-    <img class="plan a" data-k="aplan" src="flow/a_plan.webp" alt="Ground floor layout of the three-level house">
-    <img class="plan b" data-k="bplan" src="flow/b_plan.webp" alt="Colour-coded ground floor plan of the two-storey house">
     <div class="says" id="says">
       <div class="say on"><h1>From concept <em>to completion.</em></h1><p>GeMani Innovations, Design and Infrastructure designs and builds homes in Sierra Leone. Scroll, and we will build one for you.</p></div>
-      <div class="say"><h2>It starts <em>in the ground.</em></h2><p>Footings first, then columns, each one sized before the digging begins.</p></div>
       <div class="say"><h2>Floor <em>by floor.</em></h2><p>Blockwork, slabs and scaffolding go up in the order the drawings set out.</p></div>
       <div class="say"><h2>Two homes. <em>One team.</em></h2><p>Architecture, structure, electrics, plumbing and construction under one roof.</p></div>
       <div class="say"><h2>Both began <em>as lines on paper.</em></h2></div>
-      <div class="say"><h2>Seen <em>from every side.</em></h2></div>
-      <div class="say"><h2>Down to <em>every room.</em></h2></div>
     </div>
     <div class="tags"><span>Three-level house</span><div class="acts" id="dacts"><a class="btn" href="#contact">Start a project</a><a class="btn line" href="#work">See our projects</a></div><span>Two-storey house</span></div>
   </div>
@@ -319,7 +309,7 @@ textarea{min-height:100px;resize:vertical}
 #out{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:14px}
 #out pre{margin:0;white-space:pre-wrap;font:14px/1.5 var(--sans);background:var(--bg);border-radius:6px;padding:12px;max-height:220px;overflow:auto}
 #out p{color:var(--soft);font-size:14px}
-.giant{font:400 clamp(120px,30vw,420px)/.8 var(--mark);text-align:center;color:var(--ink);opacity:.95;margin-top:72px;white-space:nowrap;letter-spacing:-.02em;transform:translateY(12%)}
+.giant{font:400 clamp(52px,7vw,88px)/1 var(--mark);text-align:center;color:var(--ink);opacity:.95;margin-top:64px;padding-bottom:44px;white-space:nowrap}
 .giant i{color:var(--amber);font-style:normal}
 @media (max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:480px){.row{grid-template-columns:minmax(0,1fr)}}
@@ -329,9 +319,9 @@ textarea{min-height:100px;resize:vertical}
     <div>
       <h2>Let's build <em>yours.</em></h2>
       <dl>
-        <div><dt>Phone and WhatsApp</dt><dd>[Your phone number]</dd></div>
-        <div><dt>Email</dt><dd>[Your email]</dd></div>
-        <div><dt>Office</dt><dd>[Office address], Freetown, Sierra Leone</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+23278218324">+232 78 218 324</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:gidiltd2112@gmail.com">gidiltd2112@gmail.com</a></dd></div>
+        <div><dt>Office</dt><dd>23 Wilberforce Road, Regent Village, Freetown, Sierra Leone</dd></div>
         <div><dt>Hours</dt><dd>Monday to Saturday, 9:00 to 19:00</dd></div>
       </dl>
     </div>
@@ -349,7 +339,7 @@ textarea{min-height:100px;resize:vertical}
       <label for="q-msg">What do you want to build?<textarea id="q-msg" placeholder="Plot size, bedrooms, storeys, budget, when you want to start"></textarea></label>
       <button class="btn" type="submit">Prepare my request</button>
       <div id="out" hidden>
-        <p>Your request is ready. Copy it and send it to us on WhatsApp or by email.</p>
+        <p>Your request is ready. Copy it and email it to gidiltd2112@gmail.com.</p>
         <pre id="q-text"></pre>
         <button class="btn line" type="button" id="q-copy">Copy request</button>
       </div>
@@ -381,29 +371,24 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
     im.onload = () => { im.ok = 1; paint(); load(i + 4); }; im.onerror = () => load(i + 4); im.src = `flow/b${String(i).padStart(2, '0')}.webp`; };
   for (let i = 0; i < 4; i++) load(i);
   const ramp = (u, a, b) => { const x = Math.min(1, Math.max(0, (u - a) / (b - a))); return x * x * (3 - 2 * x); };
-  const starts = [0, .4, 1.15, 3.3, 4.45, 5.3, 6.25];
-  const set = (k, o, s) => { const e = K[k]; e.style.opacity = o; if (s) e.style.transform = `scale(${s})`; };
+  const starts = [0, .35, 2.1, 3.08], saysBox = document.getElementById('says');
   const draw = (u) => {
-    want = Math.round(Math.min(1, Math.max(0, (u - .15) / 3)) * (N - 1)); paint();
-    const lit = ramp(u, 3.15, 3.6), sk = ramp(u, 4.2, 4.7), air = ramp(u, 5.05, 5.5), pl = ramp(u, 6, 6.45);
-    const out = 1 - ramp(u, 5.95, 6.3), z = 1 + .5 * ramp(u, 5.8, 6.4);
-    set('paper', sk);
-    cv.style.opacity = u > 3.65 ? 0 : 1;
-    set('adusk', sk >= 1 ? 0 : lit); set('ask', air >= 1 ? 0 : sk); set('aair', air * out, z);
-    set('bdusk', sk >= 1 ? 0 : 1); set('bsk', air >= 1 ? 0 : sk); set('bair', air * out, z);
-    K.bdusk.style.filter = `brightness(${(.78 + .3 * lit).toFixed(3)})`;
-    set('aplan', pl, .86 + .14 * pl); set('bplan', pl, .86 + .14 * pl);
+    want = Math.round(Math.min(1, Math.max(0, (u - .1) / 1.9)) * (N - 1)); paint();
+    const lit = ramp(u, 1.95, 2.5), sk = ramp(u, 2.85, 3.35);
+    K.paper.style.opacity = sk; cv.style.opacity = u > 2.55 ? 0 : 1;
+    K.adusk.style.opacity = sk >= 1 ? 0 : lit; K.bdusk.style.opacity = sk >= 1 ? 0 : 1;
+    K.ask.style.opacity = K.bsk.style.opacity = sk;
     let s = 0; starts.forEach((v, i) => { if (u >= v) s = i; });
     says.forEach((e, i) => e.classList.toggle('on', i === s));
-    document.getElementById('says').style.opacity = u < 4.45 ? 1 - ramp(u, 4.15, 4.38) : ramp(u, 4.48, 4.72);
-    dacts.classList.toggle('off', s !== 0 && s !== 6);
+    saysBox.style.opacity = u < 3.08 ? 1 - ramp(u, 2.8, 3.02) : ramp(u, 3.12, 3.35);
+    dacts.classList.toggle('off', s !== 0 && s !== 3);
     const light = sk > .5; ds.classList.toggle('light', light);
     const past = duo.getBoundingClientRect().bottom < 40, cb = creed.getBoundingClientRect().bottom;
     hd.classList.toggle('onlight', past ? cb > 40 : light);
   };
   const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
   let pos = 0, raf = 0;
-  const target = () => Math.min(1, Math.max(0, -duo.getBoundingClientRect().top / (duo.offsetHeight - innerHeight))) * 7;
+  const target = () => Math.min(1, Math.max(0, -duo.getBoundingClientRect().top / (duo.offsetHeight - innerHeight))) * 3.6;
   const tick = () => { const t = target(), d = t - pos; pos = still || Math.abs(d) < .004 ? t : pos + d * .16; draw(pos); raf = pos === t ? 0 : requestAnimationFrame(tick); };
   const kick = () => { if (!raf) raf = requestAnimationFrame(tick); };
   addEventListener('scroll', kick, { passive: true }); addEventListener('resize', kick); pos = target(); draw(pos);
