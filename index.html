@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>G.I.D.I</title>
-<meta name="claude:search" content="Company website for G.I.D.I, a design and construction firm. It opens on two houses side by side: scrolling builds one from footings to finished home beside the other, lights both at dusk, then settles into a pencil sketch. Then a four-step process, services, figures and a quote request. Dark cinematic style with a cream paper interlude.">
+<meta name="claude:search" content="Company website for G.I.D.I, a design and construction firm. It opens on two houses side by side: scrolling builds one from footings to finished home beside the other, lights both at dusk, then settles into a pencil sketch. Then a four-step process, services, figures and a quote request. Light sky-white style with navy text and amber buttons.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Norican&family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap">
 <style>
-/* Dark builder's portfolio: a two-house scroll stage, a cream paper interlude, then full-width dark bands. Single palette by design. */
+/* Dark builder's portfolio: a two-house scroll stage, a cream paper interlude, then full-width dark bands. Colours are set in the palette block at the end of the page (Sky White). */
 :root{color-scheme:dark;--bg:#0B1626;--deep:#07101C;--panel:#12223A;--ink:#F2EEE6;--soft:#B8C3D3;--line:#24364F;--amber:#E3A21A;
 --mark:"Norican","Brush Script MT",cursive;--sans:"Manrope","Segoe UI",system-ui,sans-serif;--serif:"Cormorant Garamond",Georgia,serif;
 --gl:max(16px,env(safe-area-inset-left,0px));--gr:max(16px,env(safe-area-inset-right,0px))}
@@ -443,5 +443,18 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<style id="palette">
+:root{color-scheme:light;--bg:#F5F8FB;--deep:#E4ECF4;--panel:#FFFFFF;--ink:#16324F;--soft:#4B6078;--line:#CBD8E5;--amber:#E3A21A}
+.dstage{background:#F5F8FB}.creed{background:#E4ECF4}.paper{background:#F5F8FB}
+.half img[data-k$="sk"]{filter:grayscale(1) brightness(1.05)}
+.half canvas{filter:none}
+header,header.onlight{background:linear-gradient(rgba(245,248,251,.96),rgba(245,248,251,.8))}
+header,header.onlight{color:#16324F}nav a:not(.btn),header.onlight nav a:not(.btn){color:#4B6078}
+.dstage.light .says,.dstage.light .tags{color:#16324F}.logo svg polygon:first-child{fill:#16324F}.logo svg text{fill:#fff}
+.creed{color:#16324F}.creed small{color:#4B6078}.way .side img{background:#0B1626}.card{box-shadow:0 0 0 1px #CBD8E5}form{box-shadow:0 0 0 1px #CBD8E5}
+.btn.line{box-shadow:inset 0 0 0 1.5px rgba(22,50,79,.5)}.arrows button:hover{background:#CBD8E5}
+.card small,.film small{color:#8A5A00}.nums b sup{color:#8A5A00}
+.player .close{background:#fff;color:#16324F}.player p{color:#DCE6F0}input::placeholder,textarea::placeholder{color:#62758A;opacity:1}
+</style>
 </body>
 </html>
