@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>G.I.D.I</title>
+<meta name="claude:search" content="Company website for G.I.D.I, a design and construction firm. It opens on two houses side by side: scrolling builds one from footings to finished home beside the other, lights both at dusk, turns them into pencil sketches, lifts to an aerial view and lands on their floor plans. Then a four-step process, services, figures and a quote request. Dark cinematic style with a cream paper interlude.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Norican&family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap">
+<style>
+/* Dark builder's portfolio: a two-house scroll stage, a cream paper interlude, then full-width dark bands. Single palette by design. */
+:root{color-scheme:dark;--bg:#0B1626;--deep:#07101C;--panel:#12223A;--ink:#F2EEE6;--soft:#B8C3D3;--line:#24364F;--amber:#E3A21A;
+--mark:"Norican","Brush Script MT",cursive;--sans:"Manrope","Segoe UI",system-ui,sans-serif;--serif:"Cormorant Garamond",Georgia,serif;
+--gl:max(16px,env(safe-area-inset-left,0px));--gr:max(16px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2{text-wrap:balance}
+em{font-family:var(--serif);font-style:italic;font-weight:500;letter-spacing:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding-left:var(--gl);padding-right:var(--gr)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:999px;background:var(--amber);color:#14110A;font:700 15px var(--sans);text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#F0B547}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px rgba(242,238,230,.5)}
+.btn.line:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.dstage.light .btn.line{color:#14233B;box-shadow:inset 0 0 0 1.5px rgba(20,35,59,.55)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top,0px);background:linear-gradient(rgba(7,16,28,.85),rgba(7,16,28,0))}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:34px;height:34px;flex:none}
+.logo b{font:400 30px/1 var(--mark)}
+.logo i{color:var(--amber);font-style:normal}
+nav{display:flex;align-items:center;gap:26px}
+nav a{text-decoration:none;font-size:14.5px;color:var(--soft)}
+nav a:hover{color:var(--ink)}
+nav .btn{color:#14110A;font-size:14px;min-height:40px;padding:0 18px}
+@media (max-width:760px){nav a:not(.btn){display:none}}
+</style>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="G.I.D.I home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,2 91.6,26 91.6,74 50,98 8.4,74 8.4,26" fill="#F2EEE6"/><polygon points="50,9 85.5,29.5 85.5,70.5 50,91 14.5,70.5 14.5,29.5" fill="none" stroke="#E3A21A" stroke-width="3"/><text x="47" y="72" text-anchor="middle" font-family="Norican, cursive" font-size="64" fill="#0B1626">G</text><circle cx="73" cy="70" r="5" fill="#E3A21A"/></svg>
+      <b>G<i>.</i>I<i>.</i>D<i>.</i>I</b>
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#work">Projects</a>
+      <a href="#about">About</a>
+      <a class="btn" href="#contact">Start a project</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<style>
+/* Opening: two houses side by side on one sticky stage. Left is built by the scroll, right stands finished; then both light up, turn to sketch, are seen from the air and land on their floor plans. */
+.duo{position:relative;height:calc(100svh + 7 * 88svh)}
+.dstage{position:sticky;top:0;height:100svh;overflow:hidden;background:linear-gradient(#0A1424 0%,#14233B 38%,#101B2C 78%,#07101C 100%)}
+.paper{position:absolute;inset:0;background:#F1EBDD;opacity:0}
+.half{position:absolute;bottom:9svh;width:52%;height:min(60svh,38vw);overflow:hidden;
+-webkit-mask:linear-gradient(transparent 0,#000 24%,#000 84%,transparent 100%);mask:linear-gradient(transparent 0,#000 24%,#000 84%,transparent 100%)}
+.half.a{left:0;width:58%;-webkit-mask:linear-gradient(transparent 0,#000 24%,#000 84%,transparent 100%),linear-gradient(270deg,transparent 0,#000 10%);-webkit-mask-composite:source-in;mask:linear-gradient(transparent 0,#000 24%,#000 84%,transparent 100%),linear-gradient(270deg,transparent 0,#000 10%);mask-composite:intersect}
+.half.b{right:0;-webkit-mask:linear-gradient(transparent 0,#000 24%,#000 84%,transparent 100%),linear-gradient(90deg,transparent 0,#000 14%);-webkit-mask-composite:source-in;mask:linear-gradient(transparent 0,#000 24%,#000 84%,transparent 100%),linear-gradient(90deg,transparent 0,#000 14%);mask-composite:intersect}
+.half canvas,.half img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;will-change:opacity,transform}
+.half img{opacity:0}
+.half.b img:first-child{opacity:1}
+.half canvas{filter:saturate(.82) brightness(.88)}
+.half.a img,.half.a canvas{object-position:78% 50%}
+.half.b img{object-position:8% 50%}
+.plan{position:absolute;bottom:13svh;width:42%;height:min(56svh,40vw);opacity:0;mix-blend-mode:multiply;object-fit:contain}
+.plan.a{left:5%}.plan.b{right:5%}
+.says{position:absolute;left:0;right:0;top:calc(84px + 3svh);text-align:center;color:var(--ink);transition:color .4s ease}
+.say{position:absolute;inset:0 0 auto;padding:0 var(--gr) 0 var(--gl);opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease;pointer-events:none}
+.say.on{opacity:1;transform:none}
+.say h1,.say h2{font-weight:600;font-size:clamp(34px,min(5.6vw,9.5svh),84px);line-height:1.02;letter-spacing:-.02em}
+.say p{margin:14px auto 0;max-width:54ch;font-size:17px;line-height:1.5;opacity:.86;text-wrap:balance}
+.tags{position:absolute;left:0;right:0;bottom:max(3.4svh,env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:0 var(--gr) 0 var(--gl);font-size:14px;color:var(--soft);transition:color .4s ease}
+.tags span{text-align:center}
+.tags .acts{display:flex;gap:12px;transition:opacity .4s ease,visibility .4s}
+.tags .acts.off{opacity:0;visibility:hidden}
+.dstage.light .says,.dstage.light .tags{color:#14233B}
+@media (max-width:760px){
+.half,.half.a,.half.b{left:0;right:auto;width:100%;height:min(27svh,60vw);bottom:auto}
+.half.a{top:35svh}.half.b{top:59svh}
+.half.a,.half.b{-webkit-mask:linear-gradient(transparent 0,#000 24%,#000 84%,transparent 100%);mask:linear-gradient(transparent 0,#000 24%,#000 84%,transparent 100%)}
+.plan{width:86%;height:26svh}.plan.a{left:7%;top:33svh;bottom:auto}.plan.b{right:7%;top:60svh;bottom:auto}
+.says{top:calc(70px + 1.5svh)}.say h1,.say h2{font-size:clamp(32px,min(10vw,6svh),46px)}.say p{font-size:15.5px;margin-top:10px}
+.tags{grid-template-columns:minmax(0,1fr);justify-items:center}.tags span{display:none}.tags .acts .btn{padding:0 18px}}
+header{transition:color .3s ease}
+header.onlight{background:linear-gradient(rgba(241,235,221,.94),rgba(241,235,221,0));color:#14233B}
+header.onlight nav a:not(.btn){color:#33435C}
+</style>
+<section class="duo" id="duo" aria-label="Two houses, from bare ground to floor plan">
+  <div class="dstage" id="dstage">
+    <div class="paper" data-k="paper"></div>
+    <div class="half a">
+      <canvas id="build" width="1120" height="630" role="img" aria-label="Three-level house being built, from footings to finished walls"></canvas>
+      <img data-k="adusk" src="flow/a_dusk.webp" alt="Render of the finished three-level house at dusk">
+      <img data-k="ask" src="flow/a_sk.webp" alt="">
+      <img data-k="aair" src="flow/a_air.webp" alt="Render of the three-level house and its roof terrace from the air">
+    </div>
+    <div class="half b">
+      <img data-k="bdusk" src="flow/b_dusk.webp" alt="Render of the finished two-storey house at dusk">
+      <img data-k="bsk" src="flow/b_sk.webp" alt="">
+      <img data-k="bair" src="flow/b_air.webp" alt="Render of the two-storey house, driveway and pool from the air">
+    </div>
+    <img class="plan a" data-k="aplan" src="flow/a_plan.webp" alt="Ground floor layout of the three-level house">
+    <img class="plan b" data-k="bplan" src="flow/b_plan.webp" alt="Colour-coded ground floor plan of the two-storey house">
+    <div class="says" id="says">
+      <div class="say on"><h1>From concept <em>to completion.</em></h1><p>GeMani Innovations, Design and Infrastructure designs and builds homes in Sierra Leone. Scroll, and we will build one for you.</p></div>
+      <div class="say"><h2>It starts <em>in the ground.</em></h2><p>Footings first, then columns, each one sized before the digging begins.</p></div>
+      <div class="say"><h2>Floor <em>by floor.</em></h2><p>Blockwork, slabs and scaffolding go up in the order the drawings set out.</p></div>
+      <div class="say"><h2>Two homes. <em>One team.</em></h2><p>Architecture, structure, electrics, plumbing and construction under one roof.</p></div>
+      <div class="say"><h2>Both began <em>as lines on paper.</em></h2></div>
+      <div class="say"><h2>Seen <em>from every side.</em></h2></div>
+      <div class="say"><h2>Down to <em>every room.</em></h2></div>
+    </div>
+    <div class="tags"><span>Three-level house</span><div class="acts" id="dacts"><a class="btn" href="#contact">Start a project</a><a class="btn line" href="#work">See our projects</a></div><span>Two-storey house</span></div>
+  </div>
+</section>
+
+<style>
+.creed{background:#F1EBDD;color:#14233B;padding-block:120px}
+.creed p{font-weight:500;font-size:clamp(28px,4.4vw,58px);line-height:1.14;letter-spacing:-.015em;max-width:20ch;text-wrap:balance}
+.creed em{font-size:1.06em}
+.creed .wrap{display:grid;gap:36px}
+.creed small{font-size:16px;line-height:1.6;max-width:56ch;color:#3D4C63}
+</style>
+<section class="creed" id="creed"><div class="wrap">
+  <p>A house is easy to draw and hard to build. <em>We do both.</em></p>
+  <small>The people who size your columns are the people who stand on your site. Nothing gets lost between the paper and the ground.</small>
+</div></section>
+
+<style>
+.films{padding-block:96px}
+.films h2{font-weight:600;font-size:clamp(32px,4.2vw,52px);line-height:1.05}
+.films .lead{color:var(--soft);margin-top:12px;max-width:52ch}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:36px}
+.film{position:relative;display:block;padding:0;border:0;background:var(--panel);border-radius:8px;overflow:hidden;cursor:pointer;text-align:left;color:var(--ink);font:inherit}
+.film img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .5s ease}
+.film:hover img{transform:scale(1.04)}
+.film .play{position:absolute;top:16px;right:16px;width:56px;height:56px;border-radius:50%;background:var(--amber);display:grid;place-items:center}
+.film .play::before{content:"";margin-left:4px;border-left:16px solid #14110A;border-top:10px solid transparent;border-bottom:10px solid transparent}
+.film div{padding:18px 20px 22px;display:grid;gap:4px}
+.film h3{font-size:21px;font-weight:600}
+.film p{color:var(--soft);font-size:15px}
+.film small{color:var(--amber);font-size:13px;font-weight:600}
+.film.wide{grid-column:1/-1}
+.film.wide img{aspect-ratio:21/9}
+@media (max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}.film.wide img{aspect-ratio:16/9}}
+.player{position:fixed;inset:0;z-index:40;background:rgba(4,9,16,.94);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.player video{width:min(100%,1200px);max-height:84vh;border-radius:6px;background:#000}
+.player .close{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:calc(14px + env(safe-area-inset-right,0px));min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--ink);color:#0B1626;font:700 14px var(--sans);cursor:pointer}
+.player p{color:var(--soft);margin-top:12px;text-align:center}
+</style>
+<section class="films" id="films" hidden>
+  <div class="wrap">
+    <h2>Four films. <em>One way of working.</em></h2>
+    <p class="lead">Every project is modelled in full before work starts on site. These films walk you through it, from the first line on paper to the finished home.</p>
+    <div class="fgrid" id="fgrid"></div>
+  </div>
+</section>
+<div class="player" id="player" hidden><button class="close" type="button" id="pclose">Close</button><div><video id="pvid" controls playsinline></video><p id="ptitle"></p></div></div>
+
+<style>
+.way{background:var(--deep);padding-block:96px}
+.way .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:start}
+.way h2{font-weight:600;font-size:clamp(32px,4.2vw,52px);line-height:1.05}
+.way .side{position:sticky;top:96px;display:grid;gap:28px}
+.way .side img{display:block;width:100%;border-radius:6px;background:var(--bg);object-fit:contain;max-height:52svh}
+.way ol{list-style:none;margin:0;padding:0}
+.way li{border-top:1px solid var(--line);padding:30px 0 34px;display:grid;gap:10px}
+.way li:last-child{border-bottom:1px solid var(--line)}
+.way h3{font-size:clamp(22px,2.4vw,30px);font-weight:600;line-height:1.15}
+.way li p{color:var(--soft);max-width:52ch}
+@media (max-width:860px){.way .wrap{grid-template-columns:minmax(0,1fr);gap:36px}.way .side{position:static}}
+</style>
+<section class="way" id="way">
+  <div class="wrap">
+    <div class="side"><h2>From your plot <em>to your keys.</em></h2><img src="img/foundation.jpg" alt="Foundation layout drawing with column grid and pad bases" loading="lazy"></div>
+    <ol>
+      <li><h3>We walk the land</h3><p>Slope, access, neighbours and soil decide more about a house than any style does, so the plot comes first.</p></li>
+      <li><h3>You see it before you pay for blocks</h3><p>Floor plans, elevations and 3D renders, so you can change your mind while it is still a drawing.</p></li>
+      <li><h3>We make it stand up</h3><p>Foundations, columns, beams and slabs are sized, and the pipes and wiring are routed through the same model.</p></li>
+      <li><h3>We build it</h3><p>Setting out, costing, supervision and progress reports, from groundbreaking to handover.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.band{padding-block:96px}
+.intro{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.intro h2,.sec h2{font-weight:600;font-size:clamp(32px,4.2vw,52px);line-height:1.05;letter-spacing:-.01em}
+.intro p{margin-top:18px;color:var(--soft);font-size:17px;max-width:46ch}
+.intro .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.intro figure{margin:0}
+.intro img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px}
+.intro figcaption{margin-top:10px;font-size:13.5px;color:var(--soft)}
+@media (max-width:860px){.intro{grid-template-columns:minmax(0,1fr);gap:28px}}
+</style>
+<section class="band" id="about">
+  <div class="wrap intro">
+    <div>
+      <h2>Welcome <em>home.</em></h2>
+      <p>G.I.D.I is led by EPB, a design engineer. One team draws the architecture, sizes the structure, lays out the electrics and plumbing, and then builds it.</p>
+      <p>Hillside plots, basements and difficult ground are where we do our best work.</p>
+      <div class="acts"><a class="btn" href="#contact">Start a project</a><a class="btn line" href="#services">What we do</a></div>
+    </div>
+    <figure><img src="img/r_rear.jpg" alt="Render of the rear veranda, balcony and pool"><figcaption>Two-storey dwelling house, concept render</figcaption></figure>
+  </div>
+</section>
+
+<style>
+.sec .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.sec .head p{color:var(--soft);max-width:46ch;margin-top:12px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:0;background:var(--panel);color:var(--ink);font-size:20px;cursor:pointer}
+.arrows button:hover{background:#1B3050}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.card{flex:0 0 min(340px,82vw);scroll-snap-align:start;background:var(--panel);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#0B1626}
+.card div{padding:20px 20px 24px;display:grid;gap:8px}
+.card h3{font-size:20px;font-weight:600}
+.card p{color:var(--soft);font-size:15px}
+.card small{color:var(--amber);font-size:13px;font-weight:600}
+</style>
+<section class="band sec" id="services" style="background:var(--deep)">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>Five ways <em>we build.</em></h2><p>Every discipline a building needs, drawn and checked together in one model.</p></div>
+      <div class="arrows"><button type="button" id="prev" aria-label="Previous service">&larr;</button><button type="button" id="next" aria-label="Next service">&rarr;</button></div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Services"></div>
+  </div>
+</section>
+
+<style>
+.facts{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.facts .bg{position:relative;border-radius:8px;overflow:hidden}
+.facts .bg img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px;margin-top:32px}
+.nums b{display:block;font-size:clamp(40px,5vw,64px);font-weight:600;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
+.nums b sup{font-size:.45em;color:var(--amber)}
+.nums span{display:block;margin-top:8px;color:var(--soft);font-size:15px}
+.facts p.lead{color:var(--soft);margin-top:14px;max-width:46ch}
+@media (max-width:860px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="work">
+  <div class="wrap facts">
+    <div>
+      <h2 style="font-weight:600;font-size:clamp(32px,4.2vw,52px);line-height:1.05">Drawn in full. <em>Then built.</em></h2>
+      <p class="lead">The two-storey house at the top of this page, as delivered to the client: one complete drawing set, from site layout to bending schedules.</p>
+      <div class="nums">
+        <div><b>41</b><span>sheets in one drawing set</span></div>
+        <div><b>417<sup>m²</sup></b><span>floor area over two storeys</span></div>
+        <div><b>5</b><span>disciplines in one model</span></div>
+        <div><b>7</b><span>3D renders before construction</span></div>
+      </div>
+    </div>
+    <div class="bg"><img src="img/r_balcony.jpg" alt="Render of the street frontage with brick-clad first floor balcony"></div>
+  </div>
+</section>
+<style>
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:96px}
+.gal figure{margin:0}
+.gal img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+.gal figcaption{margin-top:8px;font-size:13.5px;color:var(--soft)}
+@media (max-width:700px){.gal{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="wrap gal">
+  <figure><img src="img/r_aerial.jpg" alt="Aerial render of the house, driveway and pool" loading="lazy"><figcaption>From above: driveway, garden and pool inside the compound wall</figcaption></figure>
+  <figure><img src="img/r_side.jpg" alt="Render of the side of the house with balconies and paved yard" loading="lazy"><figcaption>Side view: glass balconies and the paved yard</figcaption></figure>
+  <figure><img src="img/r_pool.jpg" alt="Render of the rear garden, porch and swimming pool" loading="lazy"><figcaption>Garden side: porch steps down to the pool</figcaption></figure>
+  <figure><img src="img/r_interior.jpg" alt="Render of the living lounge" loading="lazy"><figcaption>Inside: the living lounge</figcaption></figure>
+  <p style="grid-column:1/-1;font-size:13px;color:var(--soft)">Renders on this page are concepts of the design, made before construction.</p>
+</div>
+
+<style>
+.now{border-top:1px solid var(--line);padding-block:56px 96px}
+.now h3{font-size:15px;color:var(--soft);font-weight:600;margin-bottom:20px}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 32px}
+.list div{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:4px}
+.list strong{font-size:17px;font-weight:600}
+.list span{color:var(--soft);font-size:15px}
+</style>
+<section class="now">
+  <div class="wrap">
+    <h3>On the drawing board now</h3>
+    <div class="list">
+      <div><strong>Residence with basement, Regent</strong><span>Basement added to suit the slope of the land.</span></div>
+      <div><strong>Hillside house, Goderich</strong><span>Redesign for a sloping site, with a basement level.</span></div>
+      <div><strong>Two-storey house, Charlotte</strong><span>Basement and ground floor foundations under way.</span></div>
+      <div><strong>Double-face billboard</strong><span>Steel support structure, modelled and detailed.</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--deep);padding-block:96px 0;overflow:hidden}
+.cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:48px}
+.cgrid h2{font-weight:600;font-size:clamp(36px,5vw,64px);line-height:1.02}
+.cgrid dl{margin:32px 0 0;display:grid;gap:18px}
+.cgrid dt{font-size:13px;color:var(--soft)}
+.cgrid dd{margin:2px 0 0;font-size:18px;user-select:all}
+form{background:var(--panel);border-radius:8px;padding:24px;display:grid;gap:14px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:16px var(--sans);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:11px 12px;width:100%}
+textarea{min-height:100px;resize:vertical}
+#out{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:14px}
+#out pre{margin:0;white-space:pre-wrap;font:14px/1.5 var(--sans);background:var(--bg);border-radius:6px;padding:12px;max-height:220px;overflow:auto}
+#out p{color:var(--soft);font-size:14px}
+.giant{font:400 clamp(120px,30vw,420px)/.8 var(--mark);text-align:center;color:var(--ink);opacity:.95;margin-top:72px;white-space:nowrap;letter-spacing:-.02em;transform:translateY(12%)}
+.giant i{color:var(--amber);font-style:normal}
+@media (max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2>Let's build <em>yours.</em></h2>
+      <dl>
+        <div><dt>Phone and WhatsApp</dt><dd>[Your phone number]</dd></div>
+        <div><dt>Email</dt><dd>[Your email]</dd></div>
+        <div><dt>Office</dt><dd>[Office address], Freetown, Sierra Leone</dd></div>
+        <div><dt>Hours</dt><dd>Monday to Saturday, 9:00 to 19:00</dd></div>
+      </dl>
+    </div>
+    <form id="quote" novalidate>
+      <div class="row">
+        <label for="q-name">Your name<input id="q-name" required placeholder="Fatmata Kamara"></label>
+        <label for="q-phone">Phone<input id="q-phone" inputmode="tel" placeholder="+232 …"></label>
+      </div>
+      <div class="row">
+        <label for="q-type">Project
+          <select id="q-type"><option>New house</option><option>Extension or renovation</option><option>Commercial building</option><option>Drawings for a permit</option><option>Structural design only</option><option>Other</option></select>
+        </label>
+        <label for="q-site">Site location<input id="q-site" placeholder="Regent, Freetown"></label>
+      </div>
+      <label for="q-msg">What do you want to build?<textarea id="q-msg" placeholder="Plot size, bedrooms, storeys, budget, when you want to start"></textarea></label>
+      <button class="btn" type="submit">Prepare my request</button>
+      <div id="out" hidden>
+        <p>Your request is ready. Copy it and send it to us on WhatsApp or by email.</p>
+        <pre id="q-text"></pre>
+        <button class="btn line" type="button" id="q-copy">Copy request</button>
+      </div>
+    </form>
+  </div>
+  <div class="giant" aria-hidden="true">G<i>.</i>I<i>.</i>D<i>.</i>I</div>
+</section>
+</main>
+
+<style>
+footer{background:var(--deep);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;padding-block:22px max(22px,env(safe-area-inset-bottom,0px));font-size:14px;color:var(--soft)}
+</style>
+<footer><div class="wrap"><span>GeMani Innovations, Design and Infrastructure</span><span>From Concept to Completion, Where Ideas Become Structures</span></div></footer>
+
+<script>
+{
+  // ---- two-house scroll stage ----
+  const duo = document.getElementById('duo'), ds = document.getElementById('dstage'), hd = document.querySelector('header'), creed = document.getElementById('creed');
+  const K = {}; ds.querySelectorAll('[data-k]').forEach((e) => { K[e.dataset.k] = e; });
+  const says = [...document.querySelectorAll('.say')], dacts = document.getElementById('dacts');
+  const N = 55, frames = [], cv = document.getElementById('build'), cx = cv.getContext('2d');
+  let drawn = -1, want = 0;
+  const paint = () => {
+    let i = want; while (i > 0 && !(frames[i] && frames[i].ok)) i--;
+    if (i !== drawn && frames[i] && frames[i].ok) { cx.drawImage(frames[i], 0, 0, cv.width, cv.height); drawn = i; }
+  };
+  const load = (i) => { if (i >= N) return; const im = new Image(); frames[i] = im;
+    im.onload = () => { im.ok = 1; paint(); load(i + 4); }; im.onerror = () => load(i + 4); im.src = `flow/b${String(i).padStart(2, '0')}.webp`; };
+  for (let i = 0; i < 4; i++) load(i);
+  const ramp = (u, a, b) => { const x = Math.min(1, Math.max(0, (u - a) / (b - a))); return x * x * (3 - 2 * x); };
+  const starts = [0, .4, 1.15, 3.3, 4.45, 5.3, 6.25];
+  const set = (k, o, s) => { const e = K[k]; e.style.opacity = o; if (s) e.style.transform = `scale(${s})`; };
+  const draw = (u) => {
+    want = Math.round(Math.min(1, Math.max(0, (u - .15) / 3)) * (N - 1)); paint();
+    const lit = ramp(u, 3.15, 3.6), sk = ramp(u, 4.2, 4.7), air = ramp(u, 5.05, 5.5), pl = ramp(u, 6, 6.45);
+    const out = 1 - ramp(u, 5.95, 6.3), z = 1 + .5 * ramp(u, 5.8, 6.4);
+    set('paper', sk);
+    cv.style.opacity = u > 3.65 ? 0 : 1;
+    set('adusk', sk >= 1 ? 0 : lit); set('ask', air >= 1 ? 0 : sk); set('aair', air * out, z);
+    set('bdusk', sk >= 1 ? 0 : 1); set('bsk', air >= 1 ? 0 : sk); set('bair', air * out, z);
+    K.bdusk.style.filter = `brightness(${(.78 + .3 * lit).toFixed(3)})`;
+    set('aplan', pl, .86 + .14 * pl); set('bplan', pl, .86 + .14 * pl);
+    let s = 0; starts.forEach((v, i) => { if (u >= v) s = i; });
+    says.forEach((e, i) => e.classList.toggle('on', i === s));
+    document.getElementById('says').style.opacity = u < 4.45 ? 1 - ramp(u, 4.15, 4.38) : ramp(u, 4.48, 4.72);
+    dacts.classList.toggle('off', s !== 0 && s !== 6);
+    const light = sk > .5; ds.classList.toggle('light', light);
+    const past = duo.getBoundingClientRect().bottom < 40, cb = creed.getBoundingClientRect().bottom;
+    hd.classList.toggle('onlight', past ? cb > 40 : light);
+  };
+  const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let pos = 0, raf = 0;
+  const target = () => Math.min(1, Math.max(0, -duo.getBoundingClientRect().top / (duo.offsetHeight - innerHeight))) * 7;
+  const tick = () => { const t = target(), d = t - pos; pos = still || Math.abs(d) < .004 ? t : pos + d * .16; draw(pos); raf = pos === t ? 0 : requestAnimationFrame(tick); };
+  const kick = () => { if (!raf) raf = requestAnimationFrame(tick); };
+  addEventListener('scroll', kick, { passive: true }); addEventListener('resize', kick); pos = target(); draw(pos);
+
+  const films = [
+    ['concept', 'GIDI_From_Concept_to_Completion_v2', 'From Concept to Completion', '1:02', 'A sketch on paper becomes a structural frame, then the wiring, then the building site, then a finished home.'],
+    ['mountain', 'GIDI_The_Mountain_House', 'The Mountain House', '1:19', 'A hillside home with terraces and a pool, from forest plot to model to finished house.'],
+    ['paper', 'GIDI_The_Paper_House', 'The Paper House', '1:03', 'A two-storey house rises out of its own drawing set.'],
+    ['transformer', 'GIDI_Transformer_House', 'Transformer House', '1:05', 'The G.I.D.I truck pulls in and the house assembles itself.']
+  ];
+  const fg = document.getElementById('fgrid');
+  const pl = document.getElementById('player'), pv = document.getElementById('pvid');
+  const closeP = () => { pv.pause(); pv.removeAttribute('src'); pv.load(); pl.hidden = true; };
+  fg.addEventListener('click', (e) => {
+    const b = e.target.closest('.film'); if (!b) return;
+    pv.src = `vid/${b.dataset.v}.mp4`; document.getElementById('ptitle').textContent = b.dataset.t;
+    pl.hidden = false; pv.play().catch(() => {}); document.getElementById('pclose').focus();
+  });
+  document.getElementById('pclose').addEventListener('click', closeP);
+  pl.addEventListener('click', (e) => { if (e.target === pl) closeP(); });
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !pl.hidden) closeP(); });
+  const services = [
+    ['Architectural design', 'plan', 'Site layout, floor plans, elevations, sections and 3D renders, ready for your permit.', 'Floor plans · renders'],
+    ['Structural design', 'sections', 'Foundations, columns, beams and slabs, sized for the loads and the ground, with bending schedules.', 'RC frames · STAAD.Pro'],
+    ['Electrical design', 'electrical', 'Lighting, power and air-conditioning layouts that match how each room is used.', 'Lighting · power · AC'],
+    ['Mechanical design', 'cutaway', 'Water supply, plumbing and drainage routed with the structure before the concrete is poured.', 'Plumbing · drainage'],
+    ['Construction', 'setting_out', 'Setting out, costing, supervision and progress reports from groundbreaking to handover.', 'BOQ · site supervision']
+  ];
+  const rail = document.getElementById('rail');
+  rail.innerHTML = services.map(([t, img, d, s]) =>
+    `<article class="card"><img src="img/${img}.jpg" alt="${t} drawing" loading="lazy"><div><small>${s}</small><h3>${t}</h3><p>${d}</p></div></article>`).join('');
+  const step = (dir) => { const c = rail.querySelector('.card'); rail.scrollBy({ left: dir * (c.offsetWidth + 18), behavior: 'smooth' }); };
+  document.getElementById('prev').addEventListener('click', () => step(-1));
+  document.getElementById('next').addEventListener('click', () => step(1));
+  rail.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+
+  const form = document.getElementById('quote');
+  const out = document.getElementById('out');
+  const txt = document.getElementById('q-text');
+  const val = (id) => document.getElementById(id).value.trim();
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!val('q-name')) { document.getElementById('q-name').focus(); return; }
+    txt.textContent = `Hello G.I.D.I,\n\nName: ${val('q-name')}\nPhone: ${val('q-phone') || '-'}\nProject: ${val('q-type')}\nSite: ${val('q-site') || '-'}\n\n${val('q-msg')}\n\nPlease send me a quotation.`;
+    out.hidden = false;
+  });
+  document.getElementById('q-copy').addEventListener('click', function () {
+    const b = this;
+    const sel = () => { const r = document.createRange(); r.selectNodeContents(txt); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected, copy it now'; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt.textContent).then(() => { b.textContent = 'Copied'; }, sel); else sel();
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
